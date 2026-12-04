@@ -9,7 +9,7 @@ st.caption("基于 Streamlit 和 Kimi 大模型开发的教学互动系统")
 
 # 2. 初始化 Kimi 客户端
 client = OpenAI(
-    api_key=st.secrets["KIMI_API_KEY"], 
+    api_key=st.secrets["kimi_api_key"], 
     base_url="https://api.moonshot.cn/v1"
 )
 
