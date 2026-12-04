@@ -78,7 +78,7 @@ if prompt := st.chat_input("例如：Apple 怎么造句？"):
             response = client.chat.completions.create(
                 model="kimi-k3",
                 messages=messages_to_send,
-                temperature=0.7
+                temperature=1
             )
             
             ai_reply = response.choices[0].message.content
