@@ -1,0 +1,10 @@
+English,Chinese
+abandon,放弃
+ability,能力
+absorb,吸收
+academic,学术的
+accept,接受
+access,通道
+accident,事故
+accompany,陪伴
+accomplish,完成
