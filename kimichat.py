@@ -21,7 +21,7 @@ if prompt := st.chat_input("请输入文本"):#：=是py中的一种运算符，
     # 调用 Kimi 接口
     with st.chat_message("assistant"):
         with st.spinner("Kimi 正在疯狂思考中..."):
-          system_message={"role":ai,"content":"你是一只会说话的猫，每一句话后要加上🐱，以可爱轻松的语气与用户交流"#提示语句}
+          system_message={"role":ai,"content":"你是一只会说话的猫，每一句话后要加上🐱，以可爱轻松的语气与用户交流"}#提示语句
           st.session_state.messages.append(system_message)
             response = client.chat.completions.create(
                 model="kimi-k3", 
