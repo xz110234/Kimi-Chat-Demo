@@ -34,4 +34,3 @@ if prompt := st.chat_input("请输入文本"):#：=是py中的一种运算符，
 
     # 把 AI 的回复加进历史记录
     st.session_state.messages.append({"role": "assistant", "content": ai_reply})
-st.session_state.messages.append({"role": "assistant", "content": ai_prompt})
