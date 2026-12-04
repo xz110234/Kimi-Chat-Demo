@@ -1,6 +1,6 @@
 import streamlit as st
 from openai import OpenAI
-client = OpenAI(api_key=st.secerts[kimi_api_key],
+client = OpenAI(api_key=st.secrets[kimi_api_key],
                 base_url="https://api.moonshot.cn/v1")
 st.title("KimiChatRobbot")#生成标题的函数
 if "messages" not in st.session_state:#session_state是一个streamlit中特殊的容器为了应对每次对话代码重跑一遍数据会丢失的问题
