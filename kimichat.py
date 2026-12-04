@@ -30,8 +30,8 @@ if prompt := st.chat_input("请输入文本"):#：=是py中的一种运算符，
             )
 
             # 提取回答
-            ai_reply = response.choices[0].message.content#会返回多个答案选第一个
-            st.markdown(ai_reply)
+          ai_reply = response.choices[0].message.content#会返回多个答案选第一个
+          st.markdown(ai_reply)
 
     # 把 AI 的回复加进历史记录
     st.session_state.messages.append({"role": "assistant", "content": ai_reply})
