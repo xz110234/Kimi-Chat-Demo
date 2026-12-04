@@ -15,7 +15,7 @@ client = OpenAI(
 
 # 3. 读取单词表（每次刷新页面会重新读取）
 try:
-    df = pd.read_csv("words.csv")
+    df = pd.read_csv("words.csv",quoting=3)
 except FileNotFoundError:
     st.error("找不到 words.csv 文件，请检查是否已上传到 GitHub！")
     st.stop()
